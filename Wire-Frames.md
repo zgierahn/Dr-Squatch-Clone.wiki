@@ -7,3 +7,4 @@ Wireframes
 ![footer-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/004ee9d5-d92a-479b-b2f5-a8aaf6ca2107)
 ![products-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/c26b2172-3419-4f2b-9411-30c9b0a0e71b)
 ![checkout-cart-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/fde4f99a-30ea-4d82-adcb-9cbe544f8ebf)
+![sinlge-product-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/ca21d82d-022c-4d5a-843d-67468c4f3fb1)
