@@ -4,3 +4,4 @@ Wireframes
 ![start-exploring-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/b35f95f1-83b3-412d-9738-64f3840e09f7)
 ![main-reviews-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/fc1138f0-7b3a-407f-95a0-c527f91c7030)
 ![lower-ad-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/56b3dd9c-52b9-4d46-9e9a-9ee8300142bb)
+![footer-wireframe](https://github.com/zgierahn/Dr-Squatch-Clone/assets/122756763/004ee9d5-d92a-479b-b2f5-a8aaf6ca2107)
