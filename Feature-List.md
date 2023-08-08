@@ -21,7 +21,7 @@ Clone of E-commerce website - DrSquatch
    * Logged in users can post reviews on products.
    * Logged in users can edit and delete their own reviews.
 
-Future Features
+# Future Features
 
 ## 3. Favorites 
 
