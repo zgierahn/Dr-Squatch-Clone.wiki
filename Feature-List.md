@@ -1,6 +1,6 @@
-# MVP Feature List
+# MVP Feature List for Dr. Stein Project
 
-Clone of E-commerce website - DrSquatch
+Clone of E-commerce website - DrSquatch.com
 
 ## 0. New account creation, log in, log out, and guest/demo login
 
@@ -23,21 +23,23 @@ Clone of E-commerce website - DrSquatch
 
 # Future Features
 
-## 3. Favorites 
+## 3. User Profiles
+
+   * All users will be able to create, view, edit, and delete a user personal profile
+
+## 4. Favorites 
 
    * Logged in users can favorite a product
    * Logged in users can view which products were favorited.
    * Logged in users can delete their favorite status of a product they favorited.
 
-## 4. User Profiles
+## 5. Search Bar
 
-   * All users will be able to create, view, edit, and delete a user personal profile
+   * All users will be able to search for and view products on the main navigation bar
 
-## 5. Dark Mode
+## 6. Dark Mode
 
    * All users will be able to choose if they want to view the website in standard or dark mode
 
-## 6. Search Bar
 
-   * All users will be able to search for and view products on the main navigation bar
 
